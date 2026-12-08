@@ -1,5 +1,4 @@
 # Problem Hook & Value Proposition (Module 1)
-# Problem Hook & Value Proposition (Module 1)
 
 ## Responses
 - **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic
