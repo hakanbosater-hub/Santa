@@ -1,5 +1,4 @@
 # AI Synthesis, Product Health & Insights Summary (Module 2)
-# AI Synthesis, Product Health & Insights Summary (Module 2)
 
 ## Responses
 - **Moment of misery / red flag #1 (e.g., “user gave up after 3 tries”):** To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
