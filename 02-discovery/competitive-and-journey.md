@@ -12,7 +12,7 @@
 - **Friction, the main barrier (moment of misery) stopping them from succeeding:** While standing at a customer's doorstep with a package in one hand and poor signal strength, they must navigate multiple screens to mark a delivery complete, only to discover the app may fail to sync, upload proof of delivery, or even lose route information entirely. As a result, they fall back on screenshots, paper manifests, and calls to dispatch.
 - **External tools, the outside platforms or tools the user is forced to use:** paper manifest
 Call or text 
-Personal route knowledge
+or Personal route knowledge
 - **The process, the 3 to 5 manual steps the user takes to get the job done:** Call or text dispatch when information is missing
 
 Contact dispatch to retrieve lost stops after crashes.
