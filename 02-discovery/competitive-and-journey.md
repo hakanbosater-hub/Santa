@@ -30,3 +30,191 @@ Keep photos on the device as evidence until confirmation is received.
      V                          V                             V                            V
 [1] Trusted Route -> [2] Confident Navigation -> [3] One-Tap Delivery -> [4] Verified Completion
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future State Journey Map - Route Driver</title>
+
+<style>
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    background:#f5f7fa;
+    margin:40px;
+    color:#333;
+}
+
+h1{
+    text-align:center;
+    color:#0058A3;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    max-width:1000px;
+    margin:auto;
+    color:#666;
+    line-height:1.6;
+    margin-bottom:50px;
+}
+
+.timeline{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    align-items:stretch;
+    flex-wrap:wrap;
+}
+
+.stage{
+    width:280px;
+    background:white;
+    border-radius:16px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+.header{
+    padding:18px;
+    color:white;
+    font-weight:600;
+    font-size:18px;
+}
+
+.stage1 .header { background:#0058A3; }
+.stage2 .header { background:#0C7C59; }
+.stage3 .header { background:#D97706; }
+.stage4 .header { background:#7C3AED; }
+
+.content{
+    padding:20px;
+}
+
+.section{
+    margin-bottom:18px;
+}
+
+.label{
+    font-size:12px;
+    text-transform:uppercase;
+    font-weight:700;
+    color:#777;
+    margin-bottom:5px;
+}
+
+.text{
+    line-height:1.5;
+}
+
+.arrow-row{
+    text-align:center;
+    margin:25px 0;
+    font-size:24px;
+    color:#999;
+    font-weight:bold;
+}
+
+.advantages{
+    margin-top:50px;
+    background:white;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.08);
+}
+
+.advantages h2{
+    color:#0058A3;
+    margin-top:0;
+}
+
+.advantages ul{
+    line-height:1.8;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    color:#666;
+    font-style:italic;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Future State Journey Map</h1>
+
+<div class="subtitle">
+<strong>Persona:</strong> Route Driver<br>
+<strong>Goal:</strong> Complete every delivery quickly and accurately with minimal administrative effort so they can stay focused on the route.<br><br>
+
+<strong>Product Strategy:</strong> Reclaim operational simplicity by stripping away legacy noise and making the platform the fastest and most reliable tool for daily delivery work.
+</div>
+
+<div class="timeline">
+
+    <div class="stage stage1">
+        <div class="header">1. Trusted Route</div>
+        <div class="content">
+
+            <div class="section">
+                <div class="label">User Action</div>
+                <div class="text">Open app → Access full route instantly, online or offline.</div>
+            </div>
+
+            <div class="section">
+                <div class="label">Internal State</div>
+                <div class="text">"I don't need screenshots or paper backups."</div>
+            </div>
+
+            <div class="section">
+                <div class="label">Pain Point Addressed</div>
+                <div class="text">Routes disappear when connectivity is lost.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="stage stage2">
+        <div class="header">2. Confident Navigation</div>
+        <div class="content">
+
+            <div class="section">
+                <div class="label">User Action</div>
+                <div class="text">Follow route → Receive real-time updates automatically.</div>
+            </div>
+
+            <div class="section">
+                <div class="label">Internal State</div>
+                <div class="text">"The route I see is the route I should follow."</div>
+            </div>
+
+            <div class="section">
+                <div class="label">Pain Point Addressed</div>
+                <div class="text">Delayed synchronization causes stale route information.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="stage stage3">
+        <div class="header">3. One-Tap Delivery</div>
+        <div class="content">
+
+            <div class="section">
+                <div class="label">User Action</div>
+                <div class="text">Mark delivered → Complete stop in a single action.</div>
+            </div>
+
+            <div class="section">
+                <div class="label">Internal State</div>
+                <div class="text">"The app keeps up with the pace of my day."</div>
+            </div>
+
+            <div class="section">
+   
+
