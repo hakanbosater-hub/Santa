@@ -1,4 +1,5 @@
 # PRD & Prototype Sprint (Module 4)
+<img width="1124" height="490" alt="image" src="https://github.com/user-attachments/assets/21ca53ed-86c1-4ee6-82f1-b3752e49825a" />
 
 > **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md`, part of your submission.
 > Do the lab in the **Module 4 · Lab 2 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
