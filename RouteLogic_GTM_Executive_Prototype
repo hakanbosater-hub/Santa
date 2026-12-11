@@ -1,1 +1,109 @@
 "C:\Users\HAJN\OneDrive - IKEA\Documents\Copilot\Created\RouteLogic_GTM_Executive_Prototype_v2.html"
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RouteLogic GTM Executive Review</title>
+
+<style>
+body{
+    font-family: Segoe UI, Arial, sans-serif;
+    background:#0f172a;
+    color:#fff;
+    margin:0;
+}
+
+.header{
+    padding:50px;
+    background:linear-gradient(135deg,#1e293b,#0f172a);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:24px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:18px;
+    padding:28px;
+    margin:24px 0;
+    box-shadow:0 8px 25px rgba(0,0,0,.35);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:24px;
+}
+
+.badge{
+    display:inline-block;
+    background:#16a34a;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:700;
+}
+
+.callout{
+    background:#334155;
+    border-left:6px solid #f97316;
+    padding:16px;
+    border-radius:10px;
+}
+
+.metric{
+    background:#0f172a;
+    padding:14px;
+    border-radius:10px;
+    margin:12px 0;
+}
+
+h2{
+    color:#f8fafc;
+}
+
+h3{
+    color:#f97316;
+}
+
+ul{
+    line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="container">
+        <h1>RouteLogic GTM Executive Review</h1>
+        <p>Dynamic Route Replanning for Delivery Disruptions</p>
+        <span class="badge">CONDITIONAL GO</span>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- SECTION 1 -->
+    <div class="card grid">
+
+        <div>
+            <h2>What is it and why?</h2>
+
+            <p>
+                Dynamic Route Replanning enables logistics teams to automatically
+                adjust delivery routes when disruptions occur, including traffic
+                incidents, vehicle breakdowns, weather events, or missed stops.
+            </p>
+
+            <h3>Why it matters</h3>
+
+            <ul>
+                <li>Reduces delivery delays and service failures</li>
+                <li>Improves dispatcher productivity by reducing manual intervention</li>
+                <li>Lowers transportation costs through optimized routing decisions</li>
+                <li>Strengthens RouteLogic's competitive differentiation
