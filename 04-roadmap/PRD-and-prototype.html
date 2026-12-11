@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RouteLogic - Driver Workflow Assist</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+  color:#1a1a1a;
+}
+
+.app{
+  max-width:430px;
+  margin:auto;
+  min-height:100vh;
+  background:white;
+}
+
+.header{
+  background:#0f4c81;
+  color:white;
+  padding:20px;
+}
+
+.header h1{
+  font-size:22px;
+}
+
+.screen{
+  display:none;
+  padding:20px;
+}
+
+.screen.active{
+  display:block;
+}
+
+.card{
+  background:white;
+  border-radius:12px;
+  padding:16px;
+  margin-bottom:16px;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.alert{
+  border-left:5px solid #ff6b00;
+}
+
+.route-change{
+  color:#ff6b00;
+  font-weight:bold;
+  margin-bottom:8px;
+}
+
+.progress-container{
+  margin:20px 0;
+}
+
+.progress-label{
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.progress-bar{
+  height:12px;
+  background:#ddd;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-fill{
+  height:100%;
+  width:0%;
+  background:#28a745;
+  transition:.3s;
+}
+
+.btn{
+  width:100%;
+  border:none;
+  border-radius:10px;
+  padding:14px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.btn-primary{
+  background:#0f4c81;
+  color:white;
+}
+
+.btn-primary:disabled{
+  background:#a0aec0;
+  cursor:not-allowed;
+}
+
+.btn-success{
+  background:#28a745;
+  color:white;
+}
+
+.route-item{
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.checklist-item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  margin-bottom:12px;
+}
+
+.checklist-item input{
+  width:22px;
+  height:22px;
+}
+
+.badge{
+  display:inline-block;
+  background:#e8f5e9;
+  color:#2e7d32;
+  padding:6px 10px;
+  border-radius:20px;
+  margin-top:10px;
+}
+
+.success-icon{
+  font-size:70px;
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.center{
+  text-align:center;
+}
+
+.reference{
+  background:#f5f7fb;
+  padding:12px;
+  border-radius:10px;
+  margin-top:16px;
+  font-weight:bold;
+}
+
+.small{
+  font-size:14px;
+  color:#666;
+}
+
+.warning{
+  color:#c53030;
+  margin-top:10px;
+  font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+
+<div class="header">
+<h1>RouteLogic</h1>
+<div>Driver Workflow Assist</div>
+</div>
+
+<!-- SCREEN 1 -->
+
+<section id="screen1" class="screen active">
+
+<div class="card">
+<h3>Current Route</h3>
+<p>Route #78451</p>
+<p class="small">4 deliveries remaining</p>
+</div>
+
+<div class="card alert">
+<div class="route-change">
+⚠ Route Change Received
+</div>
+
+<p>
+Delivery stop #3 has changed due to customer
+availability.
+</p>
+
+<br>
+
+<button class="btn btn-primary" onclick="openWorkflow()">
+Review Changes
+</button>
+
+</div>
+
+<div class="progress-container">
+<div class="progress-label">Workflow Progress: 0 of 3 completed</div>
+
+<div class="progress-bar">
+<div class="progress-fill" style="width:0%"></div>
+</div>
+</div>
+
+</section>
+
+<!-- SCREEN 2 -->
+
+<section id="screen2" class="screen">
+
+<div class="card">
+<h3>Updated Route</h3>
+
+<div class="route-item">
+Stop 1 ✅ Completed
+</div>
+
+<div class="route-item">
+Stop 2 ✅ Completed
+</div>
+
+<div class="route-item">
+Stop 3 ➜ Updated Address
+</div>
+
+<div class="route-item">
+Stop 4 Pending
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Step 1: Acknowledge Change</h3>
+
+<label class="checklist-item">
+<input type="checkbox" id="acknowledge">
+<span>I have reviewed the route update</span>
+</label>
+
+<h3>Step 2: Compliance Checklist</h3>
+
+<label class="checklist-item">
+<input type="checkbox" class="task">
+<span>Vehicle safety verified</span>
+</label>
+
+<label class="checklist-item">
+<input type="checkbox" class="task">
+<span>Proof-of-delivery requirements reviewed</span>
+</label>
+
+<h3>Step 3: Ready to Continue</h3>
+
+<label class="checklist-item">
+<input type="checkbox" class="task">
+<span>Ready to resume route</span>
+</label>
+
+<div class="progress-container">
+
+<div class="progress-label">
+Progress:
+<span id="progressText">0 / 4 completed</span>
+</div>
+
+<div class="progress-bar">
+<div id="progressFill" class="progress-fill"></div>
+</div>
+
+</div>
+
+<div id="validationMessage"
+     class="warning">
+Complete all required items before submission.
+</div>
+
+<br>
+
+<button
+id="submitBtn"
+class="btn btn-success"
+disabled
+onclick="finishWorkflow()">
+Complete Workflow
+</button>
+
+</div>
+
+</section>
+
+<!-- SCREEN 3 -->
+
+<section id="screen3" class="screen">
+
+<div class="card center">
+
+<div class="success-icon">
+✅
+</div>
+
+<h2>Workflow Completed</h2>
+
+<br>
+
+<p>
+All compliance requirements have been completed
+successfully.
+</p>
+
+<div class="badge">
+Compliance Status: COMPLETE
+</div>
+
+<div class="reference">
+Reference #: RL-78451
+</div>
+
+<br>
+
+<p>
+Route update acknowledged and recorded.
+</p>
+
+<br>
+
+<button class="btn btn-primary"
+onclick="restart()">
+Return to Active Route
+</button>
+
+</div>
+
+</section>
+
+</div>
+
+<script>
+
+const acknowledge =
+document.getElementById('acknowledge');
+
+const tasks =
+document.querySelectorAll('.task');
+
+const submitBtn =
+document.getElementById('submitBtn');
+
+function showScreen(id){
+
+document
+.querySelectorAll('.screen')
+.forEach(screen => {
+screen.classList.remove('active');
+});
+
+document
+.getElementById(id)
+.classList.add('active');
+}
+
+function openWorkflow(){
+showScreen('screen2');
+}
+
+function updateProgress(){
+
+const total = 4;
+
+let completed =
+(acknowledge.checked ? 1 : 0);
+
+tasks.forEach(task=>{
+if(task.checked) completed++;
+});
+
+const percent =
+(completed/total)*100;
+
+document.getElementById(
+'progressFill'
+).style.width = percent + '%';
+
+document.getElementById(
+'progressText'
+).textContent =
+completed + ' / ' + total + ' completed';
+
+const allDone =
+completed === total;
+
+submitBtn.disabled = !allDone;
+
+document.getElementById(
+'validationMessage'
+).style.display =
+allDone ? 'none' : 'block';
+}
+
+acknowledge.addEventListener(
+'change',
+updateProgress
+);
+
+tasks.forEach(task=>{
+task.addEventListener(
+'change',
+updateProgress
+);
+});
+
+function finishWorkflow(){
+
+if(submitBtn.disabled){
+return;
+}
+
+showScreen('screen3');
+}
+
+function restart(){
+
+document
+.querySelectorAll(
+'input[type="checkbox"]'
+)
+.forEach(box=>{
+box.checked=false;
+});
+
+document.getElementById(
+'progressFill'
+).style.width='0%';
+
+showScreen('screen1');
+}
+
+</script>
+
+</body>
+</html>
