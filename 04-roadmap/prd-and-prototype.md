@@ -1,18 +1,20 @@
 # PRD & Prototype Sprint (Module 4)
-<img width="1124" height="490" alt="image" src="https://github.com/user-attachments/assets/21ca53ed-86c1-4ee6-82f1-b3752e49825a" />
-
-> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md`, part of your submission.
-> Do the lab in the **Module 4 · Lab 2 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It deepens the top feature from your `roadmap-prd-prototype.md`.
 
 ## Pick & scope with MoSCoW
-- **The "Now" feature you are scoping (name and one-line core description):** _(not filled in)_
-- **Your finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What you demoted from Must to Should or Won't, and why:** _(not filled in)_
+- **The “Now” feature I’m scoping (name + one-line core description):** One-Click Compliance Checklist.
+Directly addresses the biggest user pain point: the 14.6-minute compliance step.
+- **My finalized Must-Haves (after overriding the AI):** Pre-filled compliance form
+Single-screen workflow
+Offline data capture
+Background synchronization
+Required field validation
+One-click submission
+Submission status feedback
+- **What I demoted from Must → Should/Won’t, and why:** _(not filled in)_
 
 ## Generate your Simplified PRD
-- **One thing your PRD makes explicit that a vague brief would have missed:** _(not filled in)_
+- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
 
 ## Prompt-to-prototype sprint
-- **Where the prototype revealed a gap in your PRD logic (what you updated):** _(not filled in)_
-- **Your prototype, as a link or a screenshot:** _(not filled in)_
+- **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** _(not filled in)_
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** "C:\Users\HAJN\OneDrive - IKEA\Documents\Copilot\Created\routelogic-prototype.html"
