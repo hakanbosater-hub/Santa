@@ -15,9 +15,9 @@ B12: Basic Offline Route Cache: Keep assigned stops accessible when connectivity
 - **Primary success metric the one number that defines success, from M3:** Percentage of eligible delivery stops successfully completed within RouteLogic without manual intervention. Target: at least 20% relative improvement compared with the control group.
 - **Baseline rate today's rate of your primary metric, from your M3 data:** Baseline pending measurement. Establish the current completion rate using historical RouteLogic delivery events before experiment launch.
 - **Guardrail metric & boundary what must not break, and how far it can move before you investigate:** Delivery record integrity: at least 99.9% of submitted completion records must be correctly persisted, with no increase in duplicate or incorrect delivery confirmations compared with control.
-- **Minimum Detectable Effect (MDE) the smallest improvement worth shipping, your floor:** 14% relative improvement over baseline. For example, if baseline completion is 70%, the minimum improvement worth detecting is 14 percentage points, reaching 84%.
+- **Minimum Detectable Effect (MDE) the smallest improvement worth shipping, your floor:** 20% relative improvement in successful in-app delivery completion compared with baseline. The equivalent absolute percentage-point improvement will be calculated once the baseline is established and used in the sample-size calculator.
 - **Sample size per arm use the calculator in the builder, baseline + MDE:** Calculate using the builder with the verified baseline and MDE in percentage points, using 80% statistical power and 5% significance.
-- **Traffic split & test duration 50/50 standard · cover ≥ 2 weekly cycles:** 50% control using the existing workflow and 50% treatment using One-Tap Delivery Completion. Run for at least two complete weekly operating cycles, extending until the required sample size is reached. Randomize by driver where operationally feasible.
+- **Traffic split & test duration 50/50 standard · cover ≥ 2 weekly cycles:** 50/50 allocation between Control A and Variant B, randomized by driver. The experiment will run for a fixed, predefined duration covering at least two complete weekly operating cycles. The final duration and read date will be established before launch based on the required sample size and expected delivery volume.
 - **Significance threshold p < 0.05 is standard, explain any deviation:** Two-sided p < 0.05, with 80% power. Ship only if the primary metric improves by at least the predefined MDE, the result is statistically significant, and guardrails remain within acceptable boundaries.
 
 ## Define your control and variant
@@ -57,13 +57,13 @@ Both groups operate under comparable delivery conditions. The only intentional d
 We expect a minimum 20% relative improvement in successful in-app delivery completion compared with the existing three-screen workflow, measured over a minimum of two complete weekly operating cycles and until the required sample size is reached.
 
 We will protect delivery record integrity throughout the experiment, maintaining at least 99.9% correctly persisted completion records, with no increase in duplicate or incorrect delivery confirmations.
-- **Your shipping criteria (filled in):** SHIP: We will approve B11: One-Tap Delivery Completion for broader rollout if the successful in-app delivery completion rate improves by at least 20% relative to the control group, with statistical significance (p < 0.05), and delivery record integrity remains at or above 99.9%, without increased duplicate or incorrect confirmations.
+- **Your shipping criteria (filled in):** SHIP: Approve broader rollout if successful in-app delivery completion improves by at least 20% relative to control, with statistical significance (p < 0.05), while maintaining delivery record integrity ≥99.9% and no increase in duplicate or incorrect confirmations.
 
-ITERATE: If the improvement is positive but below the 20% relative target, or results are statistically inconclusive, we will investigate usability issues, refine the workflow, and conduct another experiment.
+ITERATE: If results are positive but below the target, or statistically inconclusive, investigate usability issues and conduct another experiment.
 
-KILL: If the primary metric shows no meaningful improvement or declines, or delivery record integrity falls below 99.9%, we will stop the rollout and reassess the solution.
+KILL: Stop rollout if the experiment demonstrates no meaningful improvement, a negative effect, or unacceptable delivery record integrity.
 
-READ DATE: Results will be evaluated after at least two complete weekly operating cycles and once the predefined sample size has been reached. The evaluation date will be established before the experiment begins. No early shipping decision will be made based on interim results.
+READ DATE: Evaluate results at the predefined experiment end date, after the required sample size has been collected. No early shipping decision based on interim results.
 - **Hardest parameter to define, and did it change your hypothesis? quick debrief:** The hardest parameter was defining the baseline completion rate and Minimum Detectable Effect (MDE).
 
 Our existing research highlights significant driver dissatisfaction, including a Driver Reporting CSAT of 1.1/5, but does not establish the percentage of deliveries successfully completed within RouteLogic.
