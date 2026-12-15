@@ -74,8 +74,4 @@ This did not change the underlying product hypothesis, but it made the experimen
 
 Before launching, we must establish the baseline using actual delivery-event data and confirm the required sample size.
 
-> **Module 5 · ★ Deliverable 5.** Repo file `05-experimentation/experimentation-plan.md`, part of your submission.
-> Do the lab in the **Module 5 · Lab Guide** (linked from the Module 5 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Experimentation Plan** slide of your Module 6 final deck.
 
-_
