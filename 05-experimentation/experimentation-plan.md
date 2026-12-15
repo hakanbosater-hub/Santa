@@ -15,7 +15,7 @@ B12: Basic Offline Route Cache: Keep assigned stops accessible when connectivity
 - **Primary success metric the one number that defines success, from M3:** Percentage of eligible delivery stops successfully completed within RouteLogic without manual intervention. Target: at least 20% relative improvement compared with the control group.
 - **Baseline rate today's rate of your primary metric, from your M3 data:** Baseline pending measurement. Establish the current completion rate using historical RouteLogic delivery events before experiment launch.
 - **Guardrail metric & boundary what must not break, and how far it can move before you investigate:** Delivery record integrity: at least 99.9% of submitted completion records must be correctly persisted, with no increase in duplicate or incorrect delivery confirmations compared with control.
-- **Minimum Detectable Effect (MDE) the smallest improvement worth shipping, your floor:** 20% relative improvement over baseline. For example, if baseline completion is 70%, the minimum improvement worth detecting is 14 percentage points, reaching 84%.
+- **Minimum Detectable Effect (MDE) the smallest improvement worth shipping, your floor:** 14% relative improvement over baseline. For example, if baseline completion is 70%, the minimum improvement worth detecting is 14 percentage points, reaching 84%.
 - **Sample size per arm use the calculator in the builder, baseline + MDE:** Calculate using the builder with the verified baseline and MDE in percentage points, using 80% statistical power and 5% significance.
 - **Traffic split & test duration 50/50 standard · cover ≥ 2 weekly cycles:** 50% control using the existing workflow and 50% treatment using One-Tap Delivery Completion. Run for at least two complete weekly operating cycles, extending until the required sample size is reached. Randomize by driver where operationally feasible.
 - **Significance threshold p < 0.05 is standard, explain any deviation:** Two-sided p < 0.05, with 80% power. Ship only if the primary metric improves by at least the predefined MDE, the result is statistically significant, and guardrails remain within acceptable boundaries.
@@ -73,5 +73,3 @@ Without this baseline, we cannot calculate a reliable sample size or determine w
 This did not change the underlying product hypothesis, but it made the experiment more precise. Instead of assuming that a simpler workflow improves driver satisfaction, we will measure whether it produces a statistically significant increase in successful in-app delivery completion.
 
 Before launching, we must establish the baseline using actual delivery-event data and confirm the required sample size.
-
-
